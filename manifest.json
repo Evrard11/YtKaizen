@@ -1,12 +1,12 @@
 {
   "manifest_version": 3,
   "name": "YtKaizen",
-  "description": "Minimal Chrome extension scaffold for YtKaizen.",
+  "description": "Chrome extension to use Youtube in Kaizen mode",
   "version": "0.1.0",
 
   "browser_specific_settings": {
     "gecko": {
-      "id": "ytkaizen@example.com",
+      "id": "https://github.com/Evrard11/YtKaizen",
       "strict_min_version": "109.0"
     }
   },
