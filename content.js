@@ -105,6 +105,18 @@ function hideNotificationsButton() {
   }
 }
 
+function changeLogo() {
+  // #TODO: change main page logo to custom svg
+}
+
+function changeCountryCode() {
+  // document.querySelector("span#country-code").innerText = 'KZ';
+  const countryCodeElement = document.querySelector("span#country-code");
+  if (countryCodeElement) {
+    countryCodeElement.innerText = 'KZ';
+  }
+}
+
 function hideAll() {
   hideHomePage();
   centerSearchBar();
@@ -114,8 +126,11 @@ function hideAll() {
   hideInlayedAds();
   hideNotificationsButton();
 }
+
 const observer = new MutationObserver(hideAll);
 observer.observe(document.body, {
   childList: true,
   subtree: true
 });
+
+changeCountryCode();
